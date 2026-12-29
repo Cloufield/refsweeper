@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+# 名单和查询结果不进仓库
+*.csv
+*.json
+report*.md
+探查报告*.md
+核查报告*.md

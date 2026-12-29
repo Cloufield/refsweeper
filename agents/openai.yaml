@@ -1,0 +1,4 @@
+interface:
+  display_name: "RefSweeper 参考文献探查"
+  short_description: "探查粘贴的参考文献列表、题录文件或按论文 DOI 提取的引文，列出撤稿、更正与科研诚信标记"
+  default_prompt: "请用 $refsweeper 逐条探查我提供的参考文献列表或题录文件，按原编号列出正式通知、第三方标记和未能确认的条目。如果我提供的是引用论文的 DOI，请先提取它的参考文献。"
