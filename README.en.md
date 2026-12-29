@@ -225,3 +225,7 @@ python3 -m unittest discover tests
 ```
 
 The tests run offline and do not access the network.
+
+## License
+
+RefSweeper's code and documentation are available under the [MIT License](LICENSE). Third-party data and lists remain subject to the terms of their respective [data sources](#data-sources).

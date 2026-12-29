@@ -225,3 +225,7 @@ python3 -m unittest discover tests
 ```
 
 测试离线运行，不访问网络。
+
+## 许可证
+
+RefSweeper 的代码和文档采用 [MIT 许可证](LICENSE)。第三方数据和名单的使用与分发遵循各自来源的许可条款，详见[数据源](#数据源)。
